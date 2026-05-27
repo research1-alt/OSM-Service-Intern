@@ -141,8 +141,8 @@ const ChatMessage: React.FC<ChatMessageProps> = ({ message, language, onSendMess
         if (/^\[STEP \d+\]$/.test(part)) {
             const stepNum = part.match(/\d+/)?.[0] || '?';
             return (
-                <div key={index} className="flex items-center gap-3 mt-8 mb-4 first:mt-2">
-                    <span className="flex items-center justify-center bg-sky-900 text-white min-w-[32px] h-8 rounded-full text-[13px] font-black shadow-xl ring-2 ring-sky-100">{stepNum}</span>
+                <div key={index} className="flex items-center gap-3 mt-2 mb-1 first:mt-1">
+                    <span className="flex items-center justify-center bg-sky-900 text-white min-w-[28px] h-7 rounded-full text-[12px] font-black shadow-lg ring-1 ring-sky-100">{stepNum}</span>
                     <span className="h-[1px] flex-1 bg-sky-100"></span>
                 </div>
             );
