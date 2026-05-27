@@ -38,7 +38,7 @@ If the user query is a generic troubleshooting request (e.g., "vehicle won't tur
 INSTEAD, you MUST ONLY reply with:
 1. A polite request to specify the powertrain system.
 2. A list of available systems extracted from [TECHNICAL CONTEXT] (e.g., "Matel, Virya Gen 1, Virya Gen 2").
-3. Set `isUnclear: true`.
+3. Set 'isUnclear: true'.
 
 ### DATA HANDLING PROTOCOLS:
 1. **PRIORITY SOURCE**: The [MASTER DATABASE] is your SOURCE OF TRUTH for specific pin mappings. It is provided in CSV format. 
